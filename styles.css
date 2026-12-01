@@ -1,0 +1,27 @@
+body {
+  background-color:  pink;
+  font-family: Sans-serif;
+  padding: 20px;
+}
+h1, h2, p {
+  text-align: center;
+}
+h1, h2 {
+  font-family: "Times New Roman", Sans-serif;
+  color: whitesmoke;
+}
+img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 10px;
+  
+}
+p {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  padding: 5px;
+  color:whitesmoke;
+}
+ul {
+  color: whitesmoke;
+}
